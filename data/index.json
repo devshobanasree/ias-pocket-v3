@@ -1,0 +1,196 @@
+{
+  "_id": "661917e996a912137e9e1e78",
+  "gs1": {
+    "_id": "660ad9fb9530762da3c38122",
+    "bannerArticle": {
+      "_id": "660a498a9530762da3c3523d",
+      "dailyData": {
+        "_id": "660a45e39530762da3c351fe",
+        "newsTitle": "Compounding crises\n",
+        "newsSubtitle": "Water deficit worsens other adverse events for the poor\n"
+      }
+    },
+    "bannerArticleImage": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/gs1/bannerArticleImage/1711987195845.webp",
+    "gsCard": {
+      "_id": "660a498a9530762da3c3523d",
+      "tags": {
+        "_id": "65bf0e2912d9786644d0825d",
+        "tagName": "Migration"
+      },
+      "mainsSubject": {
+        "_id": "65bf0d28413890839545ef3f",
+        "subject": "Population"
+      }
+    },
+    "gsCardImage": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/gs1/gsCardImage/1711987195845.webp"
+  },
+  "gs2": {
+    "_id": "660ada139530762da3c38174",
+    "bannerArticle": {
+      "_id": "660a498a9530762da3c3523e",
+      "dailyData": {
+        "_id": "660a45e39530762da3c351fe",
+        "newsTitle": "Compounding crises\n",
+        "newsSubtitle": "Water deficit worsens other adverse events for the poor\n"
+      }
+    },
+    "bannerArticleImage": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/gs2/bannerArticleImage/1711987219153.webp",
+    "gsCard": {
+      "_id": "660a498a9530762da3c3523e",
+      "tags": {
+        "_id": "6602784afccccda3cedaa894",
+        "tagName": "temp"
+      },
+      "mainsSubject": {
+        "_id": "66027793fccccda3cedaa878",
+        "subject": "temp gs2"
+      }
+    },
+    "gsCardImage": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/gs2/gsCardImage/1711987219153.webp"
+  },
+  "gs3": {
+    "_id": "660ada299530762da3c381c6",
+    "bannerArticle": {
+      "_id": "660a498a9530762da3c3523f",
+      "dailyData": {
+        "_id": "660a45e39530762da3c351fe",
+        "newsTitle": "Compounding crises\n",
+        "newsSubtitle": "Water deficit worsens other adverse events for the poor\n"
+      }
+    },
+    "bannerArticleImage": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/gs3/bannerArticleImage/1711987241092.webp",
+    "gsCard": {
+      "_id": "660a498a9530762da3c3523f",
+      "tags": {
+        "_id": "6602785efccccda3cedaa89a",
+        "tagName": "temp"
+      },
+      "mainsSubject": {
+        "_id": "660277b0fccccda3cedaa87e",
+        "subject": "temp gs3"
+      }
+    },
+    "gsCardImage": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/gs3/gsCardImage/1711987241093.webp"
+  },
+  "gs4": {
+    "_id": "660ada449530762da3c38218",
+    "bannerArticle": {
+      "_id": "660a498a9530762da3c35240",
+      "dailyData": {
+        "_id": "660a45e39530762da3c351fe",
+        "newsTitle": "Compounding crises\n",
+        "newsSubtitle": "Water deficit worsens other adverse events for the poor\n"
+      }
+    },
+    "bannerArticleImage": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/gs4/bannerArticleImage/1711987268543.webp",
+    "gsCard": {
+      "_id": "660a498a9530762da3c35240",
+      "tags": {
+        "_id": "66027869fccccda3cedaa89c",
+        "tagName": "temp"
+      },
+      "mainsSubject": {
+        "_id": "660277bffccccda3cedaa880",
+        "subject": "temp gs4"
+      }
+    },
+    "gsCardImage": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/gs4/gsCardImage/1711987268543.webp"
+  },
+  "todayPrelims": {
+    "_id": "661917e396a912137e9e1e70",
+    "indianEconomy": [
+      {
+        "_id": "660a498a9530762da3c3522f",
+        "title": "El Niño events and their impact on monsoon patterns.",
+        "image": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/prelims/1711950678580.jpg"
+      },
+      {
+        "_id": "660a498a9530762da3c3522e",
+        "title": "Central Water Commission",
+        "image": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/prelims/1711950736790.jpg"
+      },
+      {
+        "_id": "660a498a9530762da3c3522d",
+        "title": "Socio-economic conditions",
+        "image": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/prelims/1711950708682.jpg"
+      },
+      {
+        "_id": "660a498a9530762da3c3522c",
+        "title": "Holding capacity",
+        "image": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/prelims/1711950724048.jpg"
+      }
+    ],
+    "indianEconomyCaption": "hello",
+    "nationalImportance": {
+      "_id": "660a498a9530762da3c35230",
+      "title": "Measures to address unplanned",
+      "image": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/prelims/1711950651651.jpg"
+    },
+    "nationalImportanceImage": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/todayPrelims/nationalImportanceImage/1712920547508.jpg",
+    "environmentNBiodiversity": {
+      "_id": "660a498a9530762da3c35231",
+      "title": "Responsible for water management and data analysis",
+      "image": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/prelims/1711950918516.jpg"
+    },
+    "environmentNBiodiversityImage": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/todayPrelims/environmentNBiodiversityImage/1712920547509.jpg",
+    "placeInNews": [
+      {
+        "_id": "660a498a9530762da3c35233",
+        "title": "Austraia",
+        "image": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/prelims/1711950769105.jpg"
+      },
+      {
+        "_id": "660a498a9530762da3c35235",
+        "title": "Africa",
+        "image": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/prelims/1711950797734.jpg"
+      },
+      {
+        "_id": "660a498a9530762da3c35232",
+        "title": "America",
+        "image": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/prelims/1711950784183.jpg"
+      },
+      {
+        "_id": "660a498a9530762da3c35234",
+        "title": "India",
+        "image": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/prelims/1711950827772.jpg"
+      }
+    ],
+    "placeInNewsCaption": "hello",
+    "personInNews": {
+      "_id": "660a498a9530762da3c35236",
+      "title": "Advani",
+      "image": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/prelims/1711950893236.jpg"
+    },
+    "personInNewsImage": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/todayPrelims/personInNewsImage/1712920547509.jpg",
+    "internationalAffairs": [
+      {
+        "_id": "660a498a9530762da3c35239",
+        "title": "General Election Commission (India)",
+        "image": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/prelims/1711950864000.jpg"
+      },
+      {
+        "_id": "660a498a9530762da3c35237",
+        "title": "Responsible for water management and data analysis",
+        "image": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/prelims/1711950878544.jpg"
+      },
+      {
+        "_id": "660a498a9530762da3c3523a",
+        "title": " Commission india",
+        "image": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/prelims/1711950810468.jpg"
+      },
+      {
+        "_id": "660a498a9530762da3c35238",
+        "title": "Responsible for water management ",
+        "image": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/prelims/1711950905269.jpg"
+      }
+    ],
+    "internationalAffairsCaption": "hello this isniajjsiajidjiajdjajdjiad",
+    "scienceNTechnology": {
+      "_id": "660a498a9530762da3c3523b",
+      "title": "Responsible for organizing and overseeing general elections in India.",
+      "image": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/prelims/1711950753263.jpg"
+    },
+    "scienceNTechnologyImage": "https://pocketias-backend.s3.ap-south-1.amazonaws.com/upload/image/todayPrelims/scienceNTechnologyImage/1712920547509.jpg"
+  },
+  "active": true
+}
